@@ -7,18 +7,18 @@ In order to play *NetEpic*, you’ll need a copy of the core rules on this page,
 
 The most recent version of *NetEpic* is *NetEpic Gold*, which was released in 2009\. *NetEpic Gold* is identical to Version 5.0 of *NetEpic*, but the books feature a lavish graphic design produced by Christian Salling (aka [“Warmaster Nice”](https://theepiclounge.wordpress.com/)).
 
-## **NetEpic Gold**
+### **NetEpic Gold**
 
-### **English Version**
+#### **English Version**
 
 * [*NetEpic Gold* Core Rulebook](https://files.netepic.org/netepicgoldcorerules_1.pdf) (PDF, 73MB)  
 * [Errata](https://files.netepic.org/net_epic_gold_correction_document_7-8-15_1.pdf) (PDF, 111KB)
 
-### **French Version**
+#### **French Version**
 
 * [Livre de règles de base *NetEpic Gold*](https://files.netepic.org/net_epic_francais_1.pdf) (PDF, 47MB)
 
-## **NetEpic 5.0**
+### **NetEpic 5.0**
 
 As mentioned above, NetEpic 5.0 contains exactly the same rules as NetEpic Gold, but the layout and formatting are more suitable for printing on home printers. The files are also a lot smaller.
 
