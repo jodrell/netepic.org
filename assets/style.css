@@ -19,8 +19,9 @@
   color: rgb(66, 66, 66);
 }
 
-h1,h2,h3 {
+h1, h1 a, h2,h3 {
   font-family: "Oswald Bold";
+  text-decoration: none;
 }
 
 strong {
@@ -28,16 +29,36 @@ strong {
 }
 
 html {
+  height: 100%;
   margin: 0;
   padding: 0;
 }
 
 body {
+  height: 100%;
   margin: 0;
   padding: 0;
   background-image: url(/assets/bg.jpg);
   background-size: cover;
   background-attachment: fixed;
+}
+
+/**
+* mobile
+*/
+@media screen and (max-width: 60em) {
+  header nav ol {
+    display: none !important;
+  }
+}
+
+/**
+* desktop
+*/
+@media screen and (min-width: 60em) {
+  #burger {
+    display: none !important;
+  }
 }
 
 header,footer {
@@ -47,33 +68,76 @@ header,footer {
   line-height: 1em;
 }
 
-header, main {
+header {
+  display: flex;
+}
+
+header, main, .hero {
   box-shadow: 0 0 1em rgba(0, 0, 0, 0.4);
 }
 
 header h1 {
+  flex-shrink: 1;    
+  white-space: nowrap;
   line-height:1em;
   margin: 0;
   padding: 0;
 }
 
+header nav {
+  flex-grow: 1;
+}
+
 header nav ol {
+  display: flex;
+  align-items: flex-end;
   margin: 0;
-  padding: 0;
+  padding: 0.75em 0 0 0;
   list-style-type: none;
+}
+
+header nav ol li:first-child {
+  flex-grow: 3;
+}
+
+header nav ol li {
+  padding-left: 2em;
+  text-align: right;
+  white-space: nowrap;
+  font-size: smaller;
 }
 
 header nav ol li a {
   font-family: "Droid Sans Bold"; 
-  font-size: smaller;
   text-decoration: none;
   color: #000;
   text-transform: uppercase;
 }
 
+#burger {
+  flex-grow: 1;
+  text-align: right;
+}
+
+#burger button {
+  width: 1.5em;
+  height: 1.5em;
+  margin: 0;
+  padding: 0;
+  border-radius: 0.2em;
+  border: 1px solid rgba(0, 0, 0, 0);
+  background-color: rgba(0, 0, 0, 0);
+  font-size: x-large;
+}
+
+#burger button:active, #burger button:hover {
+  border: 1px solid rgb(66, 66, 66);
+}
+
 main {
-  margin: 2em 10%;
-  padding: 1em 2em;
+  min-height: 100vh;
+  margin: 2em max(calc(100vw - 50em) / 2, 2em); 
+  padding: 1em;
   background-color: rgba(255, 255, 255, 0.5);
 }
 
@@ -86,6 +150,14 @@ main h2 {
   display: block;
   margin: 0 auto 1em auto;
   max-width: 50%;
+}
+
+main ul {
+  padding-left: 4em;
+}
+
+main ul li {
+  margin-top: 0.5em;
 }
 
 .hero {
