@@ -1,0 +1,9 @@
+title: "EpiCentre: The Home of NetEpic"
+email: "admin@netepic.org"
+baseurl: "/"
+url: "https://netepic.org"
+excerpt_separator: <!--more-->
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-loading-lazy
