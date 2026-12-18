@@ -28,6 +28,8 @@ As mentioned above, NetEpic 5.0 contains exactly the same rules as NetEpic Gold,
 * [Tactica](https://files.netepic.org/02c_netepic_tactica_v5_final_1.pdf) (PDF, 162KB)  
 * [Condensed Rules](https://files.netepic.org/new-cards/Net-Epic-Condensed-Rules-07-09-2023.pdf) (PDF)
 
+### More Downloads
+
 * [Click here for more downloads](https://files.netepic.org/), including optional rules, additional army books, play aids (counters, tokens etc) and army cards.
 
 <img src="/assets/bugs.jpg" class="hero">
