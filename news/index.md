@@ -7,10 +7,8 @@ title: News
 
 {% for post in posts %}
   <section>
-    <h3><a href="{{ post.url }}">{{ post.title }}</a></h3>
-    <p class="post-meta">
-      Posted on {{ post.date | date: "%A, %B %Y" }}
-    </p>
+    <h3 style="margin-bottom:0"><a href="{{ post.url }}">{{ post.title }}</a></h3>
+    <p class="post-meta" style="margin-top:0">Posted on {{ post.date | date: "%A, %B %Y" }}</p>
 
     <div class="post-excerpt">{{ post.excerpt }}</div>
 

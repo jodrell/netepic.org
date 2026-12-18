@@ -1,5 +1,5 @@
 ---
-title: Welcome to NetEpic.org
+title: "EpiCentre: The Home of NetEpic"
 layout: default
 ---
 

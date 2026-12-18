@@ -3,5 +3,9 @@ layout: default
 ---
 
 <article>
-  {{ content }}
+  <p class="post-meta" style="text-align:center;margin-top:0">Posted on {{ page.date | date: "%A, %B %Y" }}</p>
+
+  <div class="post-content">{{ content }}</div>
+
+  <p><a href="/news/">&#x21D0; News</a></p>
 </article>

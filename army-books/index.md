@@ -3,7 +3,7 @@ title: Army Books
 layout: default
 ---
 
-In order to play *NetEpic*, you’ll need a copy of the [core rules](https://netepic.org/core-rules/), and at least one of the following army books (obviously, you’ll also need some miniatures\!).
+In order to play *NetEpic*, you’ll need a copy of the [core rules](/core-rules/), and at least one of the following army books (obviously, you’ll also need some miniatures\!).
 
 Army books for both *NetEpic Gold* and *NetEpic 5.0* are listed below. Both versions contain the same material, but the *NetEpic Gold* books feature a lavish graphic design produced by Christian Salling (aka [“Warmaster Nice”](https://theepiclounge.wordpress.com/)), while the *NetEpic 5.0* books have a simpler design better suited to home printing.
 

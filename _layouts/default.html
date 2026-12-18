@@ -7,6 +7,7 @@
   <link rel="alternate" type="application/rss+xml" href="/feed.xml">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   <link rel="shortcut icon" href="/assets/logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta property="og:site_name" content="{{ site.title }}">
   <meta property="og:title" content="{{ page.title | strip_html | strip }} - {{ site.title }}">
@@ -16,7 +17,18 @@
   <meta property="og:type" content="{% if page.collection == 'posts' %}post{% else %}website{% endif %}">
   <meta property="og:locale" content="en_US">
   <script>
-    function displayMenu() {
+    function toggleMenu() {
+      const menu = document.querySelector("header nav ol");
+
+      if ("block" != menu.style.getPropertyValue("display")) {
+        menu.style.setProperty("display", "block", "important");
+        document.querySelector("#burger").style.setProperty("flex-grow", "0", "important");
+
+      } else {
+        menu.style.setProperty("display", "none", "important");
+        document.querySelector("#burger").style.setProperty("flex-grow", "1", "important");
+
+      }
     }
   </script>
 </head>
@@ -31,10 +43,10 @@
         <li><a href="/community/">Community</a></li>
         <li><a href="/disclaimer/">Disclaimer</a></li>
       </ol>
+      <div id="burger">
+        <button onclick="toggleMenu()">☰</button>
+      </div>
     </nav>
-    <div id="burger">
-      <button onclick="displayMenu()">☰</button>
-    </div>
   </header>
   <main>
     <div><img alt="[NetEpic Logo]" title="NetEpic" id="logo" src="/assets/logo.png"></div>
@@ -42,7 +54,12 @@
     <div id="content">{{ content }}</div>
   </main>
   <footer>
-    <p>© The NetEpic Discussion Group</p>
+    <p>
+      © {{ "now" | date: "%Y" }} The NetEpic Discussion Group
+      &mdash;
+      Maintained and hosted by <a href="https://jodrell.org">𝔍𝔬𝔡𝔯𝔢𝔩𝔩.𝔬𝔯𝔤</a>
+    </p>
   </footer>
+  <script src="//analytics.tau.uk.com" async>
 </body>
 </html>

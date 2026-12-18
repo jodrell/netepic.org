@@ -24,6 +24,15 @@ h1, h1 a, h2,h3 {
   text-decoration: none;
 }
 
+h1,h2,h3 {
+  font-variant-caps: small-caps;
+  letter-spacing:2.5%;
+}
+
+a:active, a:hover {
+  color: #a44 !important;
+}
+
 strong {
   font-family: "Droid Sans Bold"; 
 }
@@ -49,6 +58,17 @@ body {
 @media screen and (max-width: 60em) {
   header nav ol {
     display: none !important;
+    position: absolute;
+    right: 1em;
+    top: 3.25em;
+    background-color: rgba(255, 255, 255, 0.75);
+    border-radius: 0.5em;
+    border: 1px solid rgba(66, 66, 66, 0.125);
+    padding:0 0.5em 0.5em 0.5em !important;
+  }
+  header nav ol li {
+    padding-top: 0.5em !important;
+    font-size: large !important;
   }
 }
 
@@ -86,6 +106,7 @@ header h1 {
 
 header nav {
   flex-grow: 1;
+  text-align: right;
 }
 
 header nav ol {
@@ -104,19 +125,13 @@ header nav ol li {
   padding-left: 2em;
   text-align: right;
   white-space: nowrap;
-  font-size: smaller;
 }
 
 header nav ol li a {
   font-family: "Droid Sans Bold"; 
   text-decoration: none;
   color: #000;
-  text-transform: uppercase;
-}
-
-#burger {
-  flex-grow: 1;
-  text-align: right;
+  font-variant-caps: small-caps;
 }
 
 #burger button {
@@ -136,9 +151,10 @@ header nav ol li a {
 
 main {
   min-height: 100vh;
-  margin: 2em max(calc(100vw - 50em) / 2, 2em); 
+  margin: 1em max(calc(100vw - 50em) / 2, 1em); 
   padding: 1em;
   background-color: rgba(255, 255, 255, 0.5);
+  line-height: 150%;
 }
 
 main h2 {
@@ -168,6 +184,11 @@ main ul li {
 
 main a {
   font-family: "Droid Sans Bold";
+}
+
+.post-meta {
+  font-style: italic;
+  font-size: smaller;
 }
 
 footer p {

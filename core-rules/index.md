@@ -3,7 +3,7 @@ title: Core Rules
 layout: default
 ---
 
-In order to play *NetEpic*, you’ll need a copy of the core rules on this page, and at least one [army book](https://netepic.org/army-books/) (obviously, you’ll also need some miniatures\!).
+In order to play *NetEpic*, you’ll need a copy of the core rules on this page, and at least one [army book](/army-books/) (obviously, you’ll also need some miniatures\!).
 
 The most recent version of *NetEpic* is *NetEpic Gold*, which was released in 2009\. *NetEpic Gold* is identical to Version 5.0 of *NetEpic*, but the books feature a lavish graphic design produced by Christian Salling (aka [“Warmaster Nice”](https://theepiclounge.wordpress.com/)).
 
