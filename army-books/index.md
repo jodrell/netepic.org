@@ -9,9 +9,7 @@ Army books for both *NetEpic Gold* and *NetEpic 5.0* are listed below. Both vers
 
 ### **BattleScribe**
 
-If you use [BattleScribe](https://battlescribe.net), you can now use it to build your NetEpic armies. For more information, [click here](https://github.com/SamwiseOfCat/NetEpic/).
-
-The BattleScribe file can also be used with apps such as [New Recruit](https://newrecruit.eu) (basically anything that supports the BattleScribe data file format).
+If you use [BattleScribe](https://battlescribe.net) or [New Recruit](https://newrecruit.eu), you can now use it to build your NetEpic armies. For more information, [click here](https://github.com/SamwiseOfCat/NetEpic/). The BattleScribe file can be used with anything that supports the BattleScribe data file format.
 
 ### ***NetEpic Gold***
 
